@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.6
+- The card-only approval tools no longer ask ChatGPT to draw a card of their own.
+
 ## 0.4.5
 - Approve in ChatGPT, every time: any Astryx card in the chat now shows open change requests with Approve and Cancel at the top, even when ChatGPT shows only one card per reply.
 - Looking something up shows a plain "Found" list, sensors included, instead of asking "Which one did you mean?".
