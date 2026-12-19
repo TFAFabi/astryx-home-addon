@@ -1,7 +1,7 @@
 configuration:
   simulate:
     name: Use sample devices
-    description: Keep this on to try Astryx Home without affecting your home. Turning it off connects real devices and requires pairing again.
+    description: Turn on to practise with pretend devices instead of your real home. Changing this requires pairing again.
   review_all:
     name: Ask before every change
     description: Require approval in the Review tab, even for lights, fans, climate and media.
