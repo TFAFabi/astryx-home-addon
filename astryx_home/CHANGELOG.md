@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+- New look for chat cards: tiles with big, easy-to-read numbers, coloured status badges and tappable level bars for brightness, volume, fan speed and blinds.
+- Car card with a battery bar, range, inside temperature, doors and one-tap actions.
+- Calmer approval card: what happens, what's worth knowing, then Cancel or Approve.
+
 ## 0.4.0
 - Approve in chat: changes that need your OK show a card in ChatGPT explaining what will happen and any risk, with Approve and Cancel. Only your tap approves; the assistant cannot. You can turn this off with "Allow approvals in ChatGPT".
 - Device cards in chat: lamps with brightness, warmth and colours; speakers and TVs with playback and volume; thermostats with target and modes; blinds with a live window; locks; fans; cars with battery, range, location, preconditioning, locks, trunk and charging; and any other device with its readings and actions.
