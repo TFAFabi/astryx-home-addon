@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1
+- ChatGPT now knows when this add-on is out of date and asks you to update it, instead of working around problems that a newer version already fixes.
+
 ## 0.5.0
 - Dashboards in one step: one approval creates a new dashboard and fills it in. Dashboards that were never edited (including the built-in one) can be designed straight away; no more "save it in Home Assistant first".
 - The approval card previews the real dashboard: its background, tabs and how many cards each has.
