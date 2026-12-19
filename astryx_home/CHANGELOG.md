@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+- Dashboards in one step: one approval creates a new dashboard and fills it in. Dashboards that were never edited (including the built-in one) can be designed straight away; no more "save it in Home Assistant first".
+- The approval card previews the real dashboard: its background, tabs and how many cards each has.
+- ChatGPT is told to finish the job itself and never to show made-up mockups.
+
 ## 0.4.9
 - After installing an app, the card lists what's still to do (sign in on its web page, fill in its settings, read its documentation) with an "Open in Home Assistant" button, and ChatGPT tells you the same. Apps with a web page are also added to the sidebar.
 
