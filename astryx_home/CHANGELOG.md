@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.2
+- Fixed card spacing: sections no longer touch, the thermostat's − and + sit beside the temperature, and car buttons stay in one row on phones.
+
 ## 0.4.1
 - New look for chat cards: tiles with big, easy-to-read numbers, coloured status badges and tappable level bars for brightness, volume, fan speed and blinds.
 - Car card with a battery bar, range, inside temperature, doors and one-tap actions.
