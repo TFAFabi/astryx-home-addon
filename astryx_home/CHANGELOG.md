@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3
+- Fixed "Couldn't open home panel" in ChatGPT: cards now open in chats connected before 0.4.
+
 ## 0.4.2
 - Fixed card spacing: sections no longer touch, the thermostat's − and + sit beside the temperature, and car buttons stay in one row on phones.
 
