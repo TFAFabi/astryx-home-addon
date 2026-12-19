@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.9
+- After installing an app, the card lists what's still to do (sign in on its web page, fill in its settings, read its documentation) with an "Open in Home Assistant" button, and ChatGPT tells you the same. Apps with a web page are also added to the sidebar.
+
 ## 0.4.8
 - Approve and Cancel show a spinner ("Applying…") right away, and come back if something fails.
 - Installing an app also turns on Start on boot, Watchdog and Auto update, then starts it. The card names the app ("Install Tailscale") and says what will be set up.
