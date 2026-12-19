@@ -5,6 +5,9 @@ configuration:
   review_all:
     name: Ask before every change
     description: Require approval in the Review tab, even for lights, fans, climate and media.
+  approve_in_chat:
+    name: Allow approvals in ChatGPT
+    description: Show Approve and Cancel buttons on change requests in ChatGPT. Only your tap can approve; the assistant cannot. Turn off to approve only here in Home Assistant.
   relay_url:
     name: Connection service address
     description: The HTTPS address from your trusted Astryx Home operator. Leave empty for local controls only.

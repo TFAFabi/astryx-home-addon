@@ -1,6 +1,6 @@
 name: Astryx Home
 description: Control devices and review proposed home changes from ChatGPT.
-version: "0.3.0"
+version: "0.4.0"
 image: "ghcr.io/tfafabi/{arch}-astryx-home"
 slug: astryx_home
 arch: [aarch64, amd64]
@@ -24,6 +24,7 @@ map:
 options:
   simulate: false
   review_all: false
+  approve_in_chat: true
   relay_url: "https://astryx-home.tipa-hub.com"
   host_relay: false
   oauth_redirect: ""
@@ -32,6 +33,7 @@ options:
 schema:
   simulate: bool
   review_all: bool
+  approve_in_chat: bool
   relay_url: str?
   host_relay: bool
   oauth_redirect: str?

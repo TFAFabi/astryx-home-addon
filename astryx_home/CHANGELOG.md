@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+- Approve in chat: changes that need your OK show a card in ChatGPT explaining what will happen and any risk, with Approve and Cancel. Only your tap approves; the assistant cannot. You can turn this off with "Allow approvals in ChatGPT".
+- Device cards in chat: lamps with brightness, warmth and colours; speakers and TVs with playback and volume; thermostats with target and modes; blinds with a live window; locks; fans; cars with battery, range, location, preconditioning, locks, trunk and charging; and any other device with its readings and actions.
+- "Which one did you mean?" and "Who's asking?" cards with tap-to-choose.
+- ChatGPT shows only the card each answer needs instead of the whole app.
+
 ## 0.3.0
 - ChatGPT understands everyday names: "my desk lamp", "the dining blinds". For personal requests it asks who is speaking, matches that person's rooms and devices, and offers a choice when several devices fit.
 - Blinds and shades open, stop and close straight from the panel and from chat.
