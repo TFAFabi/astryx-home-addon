@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0
+- ChatGPT understands everyday names: "my desk lamp", "the dining blinds". For personal requests it asks who is speaking, matches that person's rooms and devices, and offers a choice when several devices fit.
+- Blinds and shades open, stop and close straight from the panel and from chat.
+- The ChatGPT panel refreshes live, reacts instantly to taps, shows who is home and a "Recently" feed, offers suggested questions per room and can go full screen.
+- A clear warning appears when ChatGPT is connected to sample devices instead of your home.
+- New tools: automation and script traces ("why didn't it run?"), activity log, template testing, blueprint import and adding app repositories.
+- Integration passwords and keys are never collected in chat; ChatGPT sends you to Home Assistant to type them.
+
 ## 0.2.3
 - Softer yard shading on the house map in dark mode.
 - Release notes now appear in the Home Assistant update dialog.

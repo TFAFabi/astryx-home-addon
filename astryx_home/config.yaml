@@ -1,6 +1,6 @@
 name: Astryx Home
 description: Control devices and review proposed home changes from ChatGPT.
-version: "0.2.3"
+version: "0.3.0"
 image: "ghcr.io/tfafabi/{arch}-astryx-home"
 slug: astryx_home
 arch: [aarch64, amd64]
