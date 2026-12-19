@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.8
+- Approve and Cancel show a spinner ("Applying…") right away, and come back if something fails.
+- Installing an app also turns on Start on boot, Watchdog and Auto update, then starts it. The card names the app ("Install Tailscale") and says what will be set up.
+
 ## 0.4.7
 - "Copy code" on the pairing screen works inside Home Assistant, and says "Press Ctrl+C" if your browser still blocks it.
 
