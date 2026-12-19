@@ -1,0 +1,22 @@
+configuration:
+  simulate:
+    name: Use sample devices
+    description: Keep this on to try Astryx Home without affecting your home. Turning it off connects real devices and requires pairing again.
+  review_all:
+    name: Ask before every change
+    description: Require approval in the Review tab, even for lights, fans, climate and media.
+  relay_url:
+    name: Connection service address
+    description: The HTTPS address from your trusted Astryx Home operator. Leave empty for local controls only.
+  host_relay:
+    name: Host the service on this device
+    description: For installers with a dedicated HTTPS reverse proxy. Keep off when using a shared service.
+  oauth_redirect:
+    name: ChatGPT callback address
+    description: Only for self-hosting. Use the exact redirect address provided by ChatGPT.
+  advanced:
+    name: Enable configuration and system tools
+    description: Allow access to configuration and requests for administrative changes. Review all changes carefully.
+  terminal:
+    name: Enable additional diagnostics
+    description: Allow four predefined system checks with local approval. Requires advanced tools.

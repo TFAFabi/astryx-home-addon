@@ -1,0 +1,39 @@
+name: Astryx Home
+description: Control devices and review proposed home changes from ChatGPT.
+version: "0.1.1"
+image: "ghcr.io/tfafabi/{arch}-astryx-home"
+slug: astryx_home
+arch: [aarch64, amd64]
+startup: application
+boot: auto
+init: false
+ingress: true
+ingress_port: 8099
+panel_admin: true
+panel_icon: mdi:home-automation
+ports:
+  8787/tcp: null
+ports_description:
+  8787/tcp: Optional private MCP server for an HTTPS reverse proxy. Never forward this port directly.
+homeassistant_api: true
+hassio_api: true
+hassio_role: manager
+map:
+  - type: homeassistant_config
+    read_only: false
+options:
+  simulate: true
+  review_all: true
+  relay_url: "https://astryx-home.tipa-hub.com"
+  host_relay: false
+  oauth_redirect: ""
+  advanced: false
+  terminal: false
+schema:
+  simulate: bool
+  review_all: bool
+  relay_url: str?
+  host_relay: bool
+  oauth_redirect: str?
+  advanced: bool
+  terminal: bool
