@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4
+- "Toggle" works for lights, fans, blinds, speakers and thermostats, and everyday controls never ask for approval, however ChatGPT phrases them.
+- Asking about one device shows just that device's card instead of the whole home.
+- Approvals point you to the card in the chat, not to Home Assistant.
+
 ## 0.4.3
 - Fixed "Couldn't open home panel" in ChatGPT: cards now open in chats connected before 0.4.
 
