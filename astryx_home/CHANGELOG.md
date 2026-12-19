@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.7
+- "Copy code" on the pairing screen works inside Home Assistant, and says "Press Ctrl+C" if your browser still blocks it.
+
 ## 0.4.6
 - The card-only approval tools no longer ask ChatGPT to draw a card of their own.
 
